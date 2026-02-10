@@ -20,8 +20,8 @@ SCOPES = [
     "https://www.googleapis.com/auth/drive"
 ]
 
-creds = Credentials.from_service_account_file(
-    "service_account.json",
+creds = Credentials.from_service_account_info(
+    st.secrets["gcp_service_account"],
     scopes=SCOPES
 )
 
@@ -76,3 +76,4 @@ if st.button("Find Assignment"):
                         st.write(f"- {c}")
                 else:
                     st.success("✅ No conflicts")
+
