@@ -44,14 +44,11 @@ All recommendations are rule-based and explainable, ensuring transparency and hu
 System Architecture
 
 User (Streamlit UI)
-|
-v
+->
 Assignment Recommendation Engine
-|
-v
+->
 Conflict Detection Engine
-|
-v
+->
 Google Sheets (2-way sync)
 
 Core Components
@@ -140,3 +137,4 @@ Running Locally (Optional)
 pip install -r requirements.txt
 streamlit run app.py
 ```
+
